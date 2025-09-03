@@ -1,12 +1,10 @@
-import { useState } from 'react'
+import AppRoutes from '@routes/AppRoutes';
+import './index.css'
 
-function App() {
-
+export default function App() {
   return (
-    <div>
-      <h1 className='font:bold width:5px border-8 justify-center align-item-center m-30' >Hello world</h1>
+    <div className="min-h-screen bg-gray-50 text-gray-900">
+      <AppRoutes />
     </div>
-  )
+  );
 }
-
-export default App
